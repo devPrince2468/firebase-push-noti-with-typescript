@@ -58,7 +58,7 @@ const PushNotificationComponent: React.FC = () => {
             }
         }
 
-        // requestPermission()
+        requestPermission()
 
         // Handle foreground notifications
         const unsubscribe = onMessage(messaging, (payload) => {

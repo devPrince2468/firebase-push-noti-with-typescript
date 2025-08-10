@@ -59,8 +59,6 @@ export default function App() {
             </button>
           </div>
           <div className="flex flex-grow">
-            {/* <RoomList onSelectRoom={setSelectedRoom} /> */}
-            {/* {selectedRoom && <ChatRoom roomId={selectedRoom} user={user} />} */}
             {<Chat user={user} />}
           </div>
         </div>
